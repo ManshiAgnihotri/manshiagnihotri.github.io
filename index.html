@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Manshi Agnihotri</title>
+<meta name="description" content="Manshi Agnihotri, Software Development Engineer II. Java, Spring Boot and microservices for connected vehicles.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#0b1330);--ink:light-dark(#121c42,#eef1ff);--soft:light-dark(#465079,#b3bde6);--line:light-dark(#d5daec,#2c3a72);
+--blue:light-dark(#1646b8,#16388f);--sand:light-dark(#ffdcb8,#1a2657);--red:#cf2f17;--link:light-dark(#1646b8,#a9c0ff);
+--sky1:light-dark(#ffecd2,#0a1231);--sky2:light-dark(#ffb488,#3d4f9f);--sun:light-dark(#fff6e2,#e9edff);
+--h1:light-dark(#9db3ec,#2b3f8c);--h2:light-dark(#5278d8,#1d2f73);--h3:light-dark(#1f4cbc,#14235a);--road:light-dark(#17244f,#070d24);--verge:light-dark(#12389a,#0e1a47)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Overpass,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
+h1{font-size:clamp(40px,5vw,60px);line-height:1.02;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(32px,4vw,46px);line-height:1.06;font-weight:800;letter-spacing:-.015em;max-width:18em}
+h3{font-size:22px;line-height:1.2;font-weight:700}
+a{color:var(--link)}:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1240px;margin:auto}
+.band{padding:clamp(56px,7vw,96px) max(5vw,16px)}
+.lead{max-width:62ch;margin-top:14px}
+button,.btn{font:700 16px/1 Overpass,Arial,sans-serif;min-height:46px;padding:4px 20px 0;border-radius:8px;border:0;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+.btn,.go{background:var(--red);color:#fff}.btn.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+
+.hero{position:relative;min-height:max(740px,min(100svh,900px));background:linear-gradient(var(--sky1),var(--sky2) 80%);padding:22px max(5vw,16px) 0;overflow:hidden}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .wrap{position:relative}
+nav{display:flex;flex-wrap:wrap;gap:0 clamp(14px,2vw,24px)}nav a{color:var(--ink);font-weight:600;text-decoration:none;min-height:44px;display:flex;align-items:center}nav a:hover{text-decoration:underline}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:40px;margin-top:clamp(20px,4vh,52px)}
+.role{font-size:clamp(19px,2vw,23px);font-weight:700;margin-top:12px}
+.intro{max-width:46ch;margin-top:12px}.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.sign{position:relative;width:340px;align-self:start}
+.sign ul{position:relative;z-index:1;background:#1646b8;border-radius:14px;padding:10px;box-shadow:inset 0 0 0 4px #1646b8,inset 0 0 0 7px #fff}
+.sign a{display:flex;justify-content:space-between;gap:16px;align-items:center;color:#fff;text-decoration:none;font-weight:700;font-size:20px;line-height:1.2;padding:15px 18px 11px}
+.sign li+li{border-top:3px solid #fff}.sign small{display:block;font-size:14px;font-weight:600}
+.sign svg{flex:none;width:26px;transition:transform .2s}.sign a:hover svg{transform:translateX(5px)}
+.sign::before,.sign::after{content:"";position:absolute;top:20px;height:900px;width:12px;background:linear-gradient(90deg,#8792b8,#5b6690)}.sign::before{left:58px}.sign::after{right:58px}
+@media(max-width:960px){.top{display:block}.sign{display:none}}
+.dash{animation:dash 1s linear infinite}@keyframes dash{to{stroke-dashoffset:120}}
+.wh{animation:spin 1.1s linear infinite;transform-box:fill-box;transform-origin:center}@keyframes spin{to{transform:rotate(360deg)}}
+.wave{animation:wave 2.4s ease-out infinite;opacity:0}.w2{animation-delay:.4s}.w3{animation-delay:.8s}@keyframes wave{15%{opacity:1}70%,to{opacity:0}}
+.lamp{opacity:0}:root[data-theme=dark] .lamp{opacity:1}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .lamp{opacity:1}}
+
+.sys{background:var(--blue);color:#fff}
+.go{margin-top:24px}
+.route{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px;margin-top:44px}
+.route::before{content:"";position:absolute;left:0;right:0;top:35px;height:10px;border-radius:5px;background:#fff4}
+.dot{position:absolute;z-index:2;width:22px;height:22px;border-radius:50%;background:#ffcf9e;box-shadow:0 0 0 5px var(--red);transform:translate(-50%,-50%);left:0;top:40px;transition:left .75s ease-in-out,top .75s ease-in-out;pointer-events:none}
+.stop button{position:relative;width:80px;height:80px;padding:0;justify-content:center;border-radius:14px;background:#fff;color:#1646b8;transition:background .2s,color .2s}
+.stop button svg{width:44px;height:44px}
+.stop h3{margin:18px 0 6px}.stop p{color:#e6ecff}
+.stop.on button{background:#ffcf9e;color:#121c42;box-shadow:0 0 0 4px var(--red)}.stop.on p{color:#fff}
+.note{margin-top:34px;font-size:15px;color:#d6e0ff}
+@media(max-width:860px){.route{grid-template-columns:minmax(0,1fr);gap:30px}.route::before{left:35px;right:auto;top:0;bottom:60px;width:10px;height:auto}.stop{display:grid;grid-template-columns:80px minmax(0,1fr);gap:0 20px}.stop button{grid-row:1/3}.stop h3{margin:2px 0 4px}}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chips button{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line);padding-inline:16px;font-weight:600;min-height:44px}
+.chips button[aria-pressed=true]{background:var(--blue);color:#fff;box-shadow:none}
+#hit{min-height:26px;margin-top:12px;color:var(--soft)}
+.job{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px 56px;border-top:4px solid var(--ink);padding-top:24px;margin-top:28px}
+.job header p{color:var(--soft)}.job header strong{display:block;font-size:19px;margin-top:6px}
+.job>ul>li{padding:0 0 26px;transition:opacity .2s}.job>ul>li+li{border-top:1px solid var(--line);padding-top:26px}
+.job li p{margin-top:8px;max-width:66ch}.tags{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:10px;font-size:15px;font-weight:600;color:var(--link)}
+.tags .hit{background:var(--red);color:#fff;border-radius:5px;padding:2px 8px 0}.dim{opacity:.35}
+@media(max-width:800px){.job{grid-template-columns:minmax(0,1fr)}}
+
+.proj{background:var(--road);color:#fff}.proj .tags{color:#ffcf9e;margin-top:22px}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px;margin-top:34px}
+.flow li{position:relative;background:#fff;color:#121c42;border-radius:12px;padding:20px 18px 16px}.flow p{margin-top:6px;font-size:16px}
+.flow li+li::before{content:"";position:absolute;left:-26px;top:50%;width:14px;height:14px;border:solid #ffcf9e;border-width:4px 4px 0 0;transform:translateY(-50%) rotate(45deg)}
+.brk{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px 56px;margin-top:48px}
+.brk dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:2px 20px;padding:13px 0 10px;border-top:1px solid #ffffff40}
+@media(max-width:860px){.flow{grid-template-columns:minmax(0,1fr)}.flow li+li::before{left:50%;top:-20px;transform:translateX(-50%) rotate(135deg)}.brk{grid-template-columns:minmax(0,1fr)}}
+.skills{background:var(--sand)}
+.two{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:48px 72px}
+.skills dl{margin-top:26px}.skills dl div{display:grid;grid-template-columns:170px minmax(0,1fr);gap:2px 20px;padding:13px 0 10px;border-top:1px solid light-dark(#121c4240,#ffffff30)}
+dt{font-weight:700}@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){.skills dl div{grid-template-columns:minmax(0,1fr)}}
+.big{font-size:clamp(76px,10vw,120px);line-height:1;font-weight:800;letter-spacing:-.04em;margin-top:26px}.big+p{font-weight:700}
+.edu h3{margin-top:22px}
+footer{background:var(--road);color:#fff}footer a{color:#fff}
+.mail{font-size:clamp(20px,3.4vw,38px);font-weight:800;margin-top:22px;overflow-wrap:anywhere}
+footer .acts{align-items:center}footer .btn.alt{color:#fff;box-shadow:inset 0 0 0 2px #fff}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.wave{opacity:1}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+<svg viewBox="0 0 1440 820" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A red car on a highway at sunrise, sending a signal to a radio mast behind it">
+<defs><clipPath id="cb"><path id="bp" d="M8 92C4 70 10 58 34 54L84 48C108 22 134 8 176 8C220 8 242 22 270 46C312 50 344 58 352 74C356 84 354 94 348 98L318 98A36 36 0 0 0 246 98L114 98A36 36 0 0 0 42 98L14 98Z"/></clipPath>
+<linearGradient id="gl" x2="1" y2="1"><stop stop-color="#dff0ff"/><stop offset="1" stop-color="#7fa3dc"/></linearGradient>
+<linearGradient id="bm"><stop stop-color="#ffe9a8" stop-opacity=".85"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></linearGradient></defs>
+<circle cx="860" cy="545" r="112" style="fill:var(--sun)"/>
+<path d="M0 560C160 480 300 500 430 548C580 470 700 500 820 556C960 480 1120 470 1240 530C1320 500 1390 500 1440 520V820H0Z" style="fill:var(--h1)"/>
+<path d="M0 610C200 540 380 560 560 612C760 560 900 580 1060 622C1200 570 1340 570 1440 600V820H0Z" style="fill:var(--h2)"/>
+<g transform="translate(330 478)" fill="none" style="stroke:var(--ink)" stroke-width="5"><path d="M0 0L-26 178M0 0L26 178M-8 52H8M-15 104H15M-8 52L15 104M8 52L-15 104M-15 104L22 150M15 104L-22 150"/><circle r="8" fill="#cf2f17" stroke="none"/></g>
+<path d="M0 660C240 610 420 640 640 664C860 620 1120 640 1440 652V820H0Z" style="fill:var(--h3)"/>
+<g style="fill:var(--verge)"><path d="M118 690C92 690 88 610 118 566C148 610 144 690 118 690Z"/><path d="M176 692C156 692 152 634 176 598C200 634 196 692 176 692Z"/><path d="M1010 692C986 692 982 620 1010 580C1038 620 1034 692 1010 692Z"/><path d="M1062 692C1044 692 1040 642 1062 610C1084 642 1080 692 1062 692Z"/></g>
+<rect y="686" width="1440" height="134" style="fill:var(--road)"/><rect y="686" width="1440" height="6" fill="#fff" opacity=".7"/>
+<path class="dash" d="M-120 778H1560" stroke="#fff" stroke-width="7" stroke-dasharray="70 50"/>
+<g fill="none" stroke="#cf2f17" stroke-width="6" stroke-linecap="round"><path class="wave" d="M652 594A26 26 0 0 1 678 568"/><path class="wave w2" d="M632 594A46 46 0 0 1 678 548"/><path class="wave w3" d="M612 594A66 66 0 0 1 678 528"/></g>
+<path class="lamp" d="M888 690L1240 650V752L888 708Z" fill="url(#bm)"/>
+<g transform="translate(540 612)"><ellipse cx="180" cy="133" rx="186" ry="9" fill="#050a1e" opacity=".55"/>
+<path d="M128 18L133 3L152 10Z" fill="#8f1c0b"/><circle cx="78" cy="98" r="37" fill="#0a1128"/><circle cx="282" cy="98" r="37" fill="#0a1128"/><path d="M34 98H326V74H34Z" fill="#0a1128"/>
+<use href="#bp" fill="#e23a1f"/><g clip-path="url(#cb)"><path d="M0 76C120 70 240 72 360 80V110H0Z" fill="#a82410"/><path d="M34 55L84 49H270C312 51 344 59 352 74" fill="none" stroke="#ff8d70" stroke-width="4"/><path d="M326 62L356 70V80L334 76Z" fill="#fff3cf"/><path d="M4 62H26V72H4Z" fill="#ffb199"/></g>
+<path d="M102 47C119 28 140 17 169 17V47Z" fill="url(#gl)"/><path d="M179 17C214 17 232 29 253 47H179Z" fill="url(#gl)"/><path d="M174 50V94M186 60H204M112 60H128" stroke="#7d1808" stroke-width="3" stroke-linecap="round" fill="none"/>
+<g id="w1"><circle cx="78" cy="100" r="31" fill="#0a1128"/><g class="wh"><circle cx="78" cy="100" r="19" fill="#cdd5ee"/><path d="M78 81V119M61.500 90.500L94.500 109.500M61.500 109.500L94.500 90.500" stroke="#5b6690" stroke-width="4"/></g><circle cx="78" cy="100" r="5" fill="#0a1128"/></g><use href="#w1" x="204"/></g>
+</svg>
+<div class="wrap">
+<nav aria-label="Main"><a href="#system">Platform</a><a href="#work">Work</a><a href="#project">Project</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<div class="top"><div>
+<h1>Manshi Agnihotri</h1>
+<p class="role">Software Development Engineer II, Visteon</p>
+<p class="intro">I build the backend that carries live data from cars to the systems that need it, using Java, Spring Boot and microservices. 3+ years in, based in Bangalore.</p>
+<div class="acts"><a class="btn" href="#contact">Get in touch</a><a class="btn alt" href="https://www.linkedin.com/in/manshi-agnihotri-891285218/">LinkedIn</a><a class="btn alt" href="https://github.com/ManshiAgnihotri">GitHub</a></div>
+</div>
+<div class="sign"><ul id="signs"></ul></div></div>
+</div>
+</header>
+<main>
+<section class="band sys" id="system"><div class="wrap">
+<h2>Follow one reading from the car to the business</h2>
+<p class="lead">This is the vehicle telemetry platform I work on at Visteon. Send a reading through it, or tap any stop to see what I built there.</p>
+<button class="go" id="send">Send a reading</button>
+<ol class="route" id="route"></ol>
+<p class="note">A simplified view of my work, not Visteon’s production architecture.</p>
+</div></section>
+
+<section class="band" id="work"><div class="wrap">
+<h2>What I’ve built</h2>
+<p class="lead">Pick a technology to see where I’ve used it.</p>
+<div class="chips" id="chips" role="group" aria-label="Filter work by technology"></div>
+<p id="hit" aria-live="polite"></p>
+<div id="jobs"></div>
+</div></section>
+
+<section class="band proj" id="project"><div class="wrap item">
+<h2>Society desk: complaints that reach the right team</h2>
+<p class="lead">In a housing society, urgent complaints get buried in a register or a WhatsApp group. In this personal project, a resident types the problem, AI decides how urgent it is and who should go, and that team gets an email.</p>
+<ol class="flow">
+<li><h3>Report</h3><p>A Spring Boot service saves the complaint to PostgreSQL and shows it live on the dashboard.</p></li>
+<li><h3>Queue</h3><p>Kafka carries it onward, so the three services never call each other directly.</p></li>
+<li><h3>Triage</h3><p>Claude picks the maintenance team and marks it urgent, normal or low.</p></li>
+<li><h3>Alert</h3><p>The team is emailed, except for low-urgency complaints.</p></li>
+</ol>
+<div class="brk"><h3>It is designed to keep working when parts fail</h3>
+<dl><div><dt>AI is unavailable</dt><dd>Keyword rules take over the triage.</dd></div>
+<div><dt>Kafka is down</dt><dd>Complaints are still accepted and move on once it returns, using a transactional outbox.</dd></div>
+<div><dt>Mail server is down</dt><dd>The email is retried for ten minutes.</dd></div>
+<div><dt>A message can’t be handled</dt><dd>It is set aside on its own topic and the rest carry on.</dd></div></dl></div>
+<div class="tags"><span>Java</span><span>Spring Boot</span><span>Microservices</span><span>REST APIs</span><span>Kafka</span><span>PostgreSQL</span><span>Claude API</span><span>Docker</span></div>
+</div></section>
+
+<section class="band skills" id="skills"><div class="wrap two">
+<div><h2>Skills</h2><dl id="sk"></dl></div>
+<div class="edu"><h2>Education</h2><p class="big">9.48</p><p>CGPA out of 10</p><h3>B.Tech, Computer Science &amp; Engineering</h3><p>Bharati Vidyapeeth College of Engineering<br>2019 to 2023</p></div>
+</div></section>
+</main>
+<footer class="band" id="contact"><div class="wrap">
+<h2>Let’s talk</h2>
+<p class="lead">Email is the best way to reach me.</p>
+<p class="mail"><a href="mailto:agnihotrimanshi6@gmail.com">agnihotrimanshi6@gmail.com</a></p>
+<div class="acts"><button class="go" id="copy" style="margin:0">Copy email</button><a class="btn alt" href="https://www.linkedin.com/in/manshi-agnihotri-891285218/">LinkedIn</a><a class="btn alt" href="https://github.com/ManshiAgnihotri">GitHub</a><a href="#top">Back to top</a></div>
+</div></footer>
+<script>
+{
+const $=i=>document.getElementById(i);
+const ic=p=>`<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.500" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+$('signs').innerHTML=[['Telemetry platform','For 3 OEM programs','system'],['Other work','APIs, AI tools, full stack','work'],['Society desk','Personal project with AI','project'],['Contact','Email, LinkedIn, GitHub','contact']].map(([t,s,h])=>`<li><a href="#${h}"><span>${t}<small>${s}</small></span>${ic('<path d="M6 24H42M28 10L42 24L28 38"/>')}</a></li>`).join('');
+
+const stops=[
+['Vehicle','<path d="M5 31V25L11 23L16 14H31L37 23L43 25V31H5Z"/><circle cx="14" cy="33" r="4"/><circle cx="34" cy="33" r="4"/>','Devices in cars across 3 OEM programs send live data, with thousands connected at once.'],
+['Gateway','<path d="M24 5L40 11V23C40 33 33 40 24 43C15 40 8 33 8 23V11Z"/><path d="M17 24L22 29L31 19"/>','I implemented the authentication, authorization and API gateway policies on OEM-facing endpoints.'],
+['Services','<rect x="6" y="6" width="15" height="15" rx="2"/><rect x="27" y="6" width="15" height="15" rx="2"/><rect x="6" y="27" width="15" height="15" rx="2"/><rect x="27" y="27" width="15" height="15" rx="2"/>','I split a monolith into independent Spring Boot services that teams can deploy and scale separately.'],
+['Data','<ellipse cx="24" cy="11" rx="16" ry="6"/><path d="M8 11V37C8 40 15 43 24 43S40 40 40 37V11M8 24C8 27 15 30 24 30S40 27 40 24"/>','Redis caching, query tuning and indexing keep responses fast and the database calm at peak.'],
+['Business systems','<rect x="5" y="8" width="38" height="26" rx="3"/><path d="M17 42H31M24 34V42M13 26L20 19L26 24L35 15"/>','My REST APIs deliver the data to internal applications in near real time.']];
+$('route').innerHTML=stops.map(([t,i,d],n)=>`<li class="stop"><button id="stop${n}" aria-label="${t}">${ic(i)}</button><h3>${t}</h3><p>${d}</p></li>`).join('')+'<li class="dot" aria-hidden="true"></li>';
+const els=[...document.querySelectorAll('.stop')],dot=document.querySelector('.dot');let at=0,timer=0;
+const show=n=>{at=n;els.forEach((e,i)=>e.classList.toggle('on',i===n));const b=els[n].querySelector('button'),r=$('route').getBoundingClientRect(),q=b.getBoundingClientRect();dot.style.left=q.right-r.left+'px';dot.style.top=q.top-r.top+q.height/2+'px'};
+const stop=()=>{clearInterval(timer);timer=0;$('send').textContent='Send a reading'};
+els.forEach((e,i)=>e.querySelector('button').onclick=()=>{stop();show(i)});
+$('send').onclick=()=>{if(timer)return stop();show(0);$('send').textContent='Stop';timer=setInterval(()=>at<4?show(at+1):stop(),1500)};
+const ro=new ResizeObserver(()=>show(at));ro.observe($('route'));
+
+const jobs=[
+{co:'Visteon Corporation',ro:'Software Development Engineer II',wh:'Bangalore',dt:'August 2023 to present',it:[
+['Vehicle telemetry platform','Designed and built a scalable platform that moves real-time data from in-vehicle devices to enterprise systems for 3 OEM programs. Its REST APIs support thousands of concurrent device connections.',['Java','Spring Boot','Microservices','REST APIs']],
+['From one monolith to independent services','Broke a monolithic service into microservices, so teams no longer have to deploy and scale everything together.',['Spring Boot','Spring MVC','Spring Data JPA','Microservices']],
+['Faster APIs under heavy traffic','Added caching, tuned queries and improved indexes on high-traffic data APIs. This reduced response latency and database load during peak usage.',['Redis','Query tuning','Indexing']],
+['Secure access for car makers','Put authentication, authorization and gateway policies in front of OEM-facing endpoints to protect customer and partner data.',['API gateway','Authentication']],
+['AI that reads logs and tickets','Built LLM features into internal engineering tools for log analysis and ticket summaries, helping the team catch issues earlier and reduce repeat defects.',['OpenAI','AWS Bedrock','LLMs']],
+['Mentoring and delivery','Mentor junior engineers through pairing, which improved test coverage and onboarding speed. Work with OEM engineers, QA and DevOps to settle requirements, fix integration issues and ship releases.',['Code review','Agile']]]},
+{co:'Deltafour Technologies',ro:'Software Development Engineer Intern',wh:'',dt:'June to August 2022',it:[
+['Work-permit management platform','Built a full-stack platform with interactive dashboards for tracking and approving work permits. Reusable components and backend APIs streamlined approvals and gave approvers a clearer view.',['React.js','Node.js','REST APIs','Chart.js']]]}];
+$('jobs').innerHTML=jobs.map(j=>`<article class="job"><header><h3>${j.co}</h3><strong>${j.ro}</strong><p>${j.wh?j.wh+'<br>':''}${j.dt}</p></header><ul>${j.it.map(([t,d,g])=>`<li class="item"><h3>${t}</h3><p>${d}</p><div class="tags">${g.map(x=>`<span>${x}</span>`).join('')}</div></li>`).join('')}</ul></article>`).join('');
+const pick=['All','Java','Spring Boot','Microservices','REST APIs','Redis','OpenAI','AWS Bedrock','Kafka','React.js','Node.js'],items=[...document.querySelectorAll('.item')];
+$('chips').innerHTML=pick.map((p,i)=>`<button id="chip${i}" aria-pressed="${!i}">${p}</button>`).join('');
+$('chips').onclick=e=>{const b=e.target.closest('button');if(!b)return;const t=b.textContent;let n=0;
+for(const c of $('chips').children)c.setAttribute('aria-pressed',c===b);
+for(const i of items){let h=t==='All';for(const s of i.querySelectorAll('.tags span')){const m=s.textContent===t;s.classList.toggle('hit',m);h=h||m}i.classList.toggle('dim',!h);n+=h}
+$('hit').textContent=t==='All'?'':`${t}: used in ${n} of ${items.length} pieces of work, highlighted below.`};
+
+$('sk').innerHTML=[['Languages','Java, C++, JavaScript, SQL'],['Backend and systems','Spring Boot, Spring MVC, Spring Data JPA, microservices, distributed systems, REST APIs, Node.js'],['Data','MySQL, MongoDB, Redis, real-time data processing'],['Cloud and DevOps','AWS, Docker, Jenkins, Git, CI/CD, open-source frameworks'],['AI and ML','OpenAI APIs, AWS Bedrock, LLM and machine learning integration'],['Frontend','React.js, HTML5, CSS3'],['Practices','Agile, code reviews, cross-functional collaboration']].map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText('agnihotrimanshi6@gmail.com');$('copy').textContent='Copied'}catch{$('copy').textContent='Select the address above'}setTimeout(()=>$('copy').textContent='Copy email',2000)};
+}
+</script>
+</body>
+</html>
